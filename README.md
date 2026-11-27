@@ -15,7 +15,7 @@
 
 <br/>
 
-> 🏠 **Maintained by [Liveupx.com](https://liveupx.com)** &nbsp;|&nbsp; ⚡ **Sponsored by [xHost.live](https://xhost.live)** *(Running on xHost⚡)*
+> 🏠 **Maintained by [Liveupx.com](https://liveupx.com)** &nbsp;|&nbsp; ⚡ **Sponsored by [tryHost.dev](https://tryHost.dev)** *(Running on xHost⚡)*
 
 </div>
 
